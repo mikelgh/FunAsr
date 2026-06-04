@@ -1,0 +1,15 @@
+# SRT 字幕输出配置
+model:
+  name: "paraformer-zh"
+  vad_model: "fsmn-vad"
+  punc_model: "ct-punc"
+  spk_model: "cam++"
+  device: "cpu"
+
+audio:
+  chunk_duration_ms: 600000
+
+output:
+  format: "srt"  # SRT 格式
+  include_timestamps: true
+  include_speaker: true
