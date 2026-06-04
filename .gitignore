@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+env/
+venv/
+ENV/
+
+# 临时文件
+temp/
+*.wav
+temp_chunk_*.wav
+
+# 日志文件
+*.log
+transcription.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 输出文件（可选，根据需要删除）
+# *.txt
+# *.srt
+# *.json
+
+# uv
+.uv/

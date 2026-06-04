@@ -1,0 +1,55 @@
+# FunASR 有声书转写配置文件
+
+# 模型配置
+model:
+  # 主识别模型（可选: paraformer-zh, SenseVoiceSmall, Fun-ASR-Nano）
+  name: "paraformer-zh"
+  
+  # VAD（语音活动检测）模型
+  vad_model: "fsmn-vad"
+  
+  # 标点恢复模型
+  punc_model: "ct-punc"
+  
+  # 说话人分离模型
+  spk_model: "cam++"
+  
+  # 运行设备: cuda (GPU) 或 cpu
+  device: "cuda"
+
+# 音频处理配置
+audio:
+  # 音频片段时长（毫秒），默认 10 分钟
+  # 长音频分割处理，避免内存溢出
+  chunk_duration_ms: 600000
+  
+  # 采样率
+  sample_rate: 16000
+  
+  # 声道数（1=单声道，2=立体声）
+  channels: 1
+
+# 输出配置
+output:
+  # 输出格式: txt, srt, json
+  format: "txt"
+  
+  # 是否包含时间戳
+  include_timestamps: true
+  
+  # 是否包含说话人标签
+  include_speaker: true
+
+# 高级配置（可选）
+advanced:
+  # 热词（提高特定词汇识别准确率）
+  # hotword: "关键词1 关键词2 关键词3"
+  
+  # 批量处理时的并发数
+  batch_size: 1
+  
+  # 日志级别: DEBUG, INFO, WARNING, ERROR
+  log_level: "INFO"
+  
+  # 临时文件目录
+  temp_dir: "./temp"

@@ -1,0 +1,29 @@
+[project]
+name = "audiobook-transcriber"
+version = "1.0.0"
+description = "基于 FunASR 的有声书 MP3 转文字工具"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "funasr>=1.0.0",
+    "torch>=2.0.0",
+    "torchaudio>=2.0.0",
+    "pydub>=0.25.1",
+    "tqdm>=4.65.0",
+    "pyyaml>=6.0",
+    "loguru>=0.7.0",
+]
+
+[project.optional-dependencies]
+gpu = []  # GPU 支持需要手动安装 CUDA 版本的 torch
+
+[project.scripts]
+transcribe = "audiobook_transcriber:main"
+
+# [build-system]
+# requires = ["setuptools>=61.0"]
+# build-backend = "setuptools.build_meta"
+
+[tool.uv]
+# UV 配置 - 仅使用阿里云镜像源
+index-url = "https://mirrors.aliyun.com/pypi/simple/"
