@@ -12,3 +12,6 @@ editdistance-s==1.0.0
 
 # 音频处理（替代 pydub，兼容 Python 3.13）
 pydub==0.25.1
+
+# GUI 音频播放
+pygame
